@@ -11,39 +11,78 @@
   <style>
 
     body {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0 0 120px 0;
+      position: relative;
       text-align: center;
       background: #fff;
       color: #555;
-      font-family: monospace, monospace;
       font-family: Arial, Helvetica, sans-serif;
-      padding: 10px;
     }
 
     a {
       text-decoration: underline;
       color: #8A2BE2;
+      font-weight: bold;
     }
 
-    span.dnone { display: none; }
+    .monospace {
+      font-family: monospace, monospace;
+    }
+
+    .dnone { display: none; }
+
+    @media (max-width: 480px) {
+      .dnone--mobile {
+        display: none;
+      }
+    }
 
     .logo {
-      max-width: 600px;
-      margin: 0 auto 0 auto;
-      text-align: left;
+      position: fixed;
+      top: 0px;
+      left: 15px;
     }
-    .logo img {}
+
+    .logo img {
+      width: 150px;
+    }
 
     .container {
       max-width: 600px;
-      margin: 0 auto 20px auto;
-      padding: 20px;
+      margin: 30px auto 0px auto;
+      padding: 30px;
       border: 0.5px solid #999;
       border-radius: 5px;
       text-align: left;
     }
 
+    @media (max-width: 1024px) { /* Single Column Layout */
+
+      body {
+        padding: 10px 20px 90px 20px;
+      }
+
+      .logo {
+        position: static;
+        max-width: 600px;
+        margin: 0 auto 0 auto;
+        text-align: left;
+      }
+
+      .logo img {
+        width: 120px;
+      }
+
+      .container {
+        margin: 0px auto 30px auto;
+      }
+
+    }
+
     h1, h2, h3, h4 {
-      margin: 0 0 20px 0;
+      margin: 0 0 30px 0;
       font-weight: bold;
       font-size: 1rem;
       text-align: left;
@@ -52,17 +91,16 @@
 
     .title,
     .subtitle {
-      margin-bottom: 20px;
+      margin-bottom: 30px;
       font-size: 1rem;
-      font-family: monospace, monospace;
     }
 
     .subtitle {
-      margin-bottom: 20px;
+      margin-bottom: 30px;
     }
 
     .paragraph {
-      margin: 0 0 10px 0;
+      margin: 0 0 20px 0;
       font-size: 0.9375rem;
       line-height: 1.25rem;
       overflow: hidden;
@@ -76,12 +114,12 @@
     }
 
     ul {
-      margin: 10px 0px 0px 10px;
+      margin: 0px 0px 0px 10px;
       padding: 0;
     }
 
     li {
-      margin: 3px 0 0px 0;
+      margin: 0px 0 10px 0;
       font-weight: normal;
       font-size: 0.9375rem;
       line-height: 1.1rem;
@@ -94,41 +132,39 @@
   <body>
 
     <div class="logo">
-      <img src="img/logo-color.svg" alt="Niche Networks logo" width="150" />
+      <img src="img/logo-color.svg" alt="Niche Networks logo" />
     </div>
 
     <div class="container">
 
-      <h1 class="title">
+      <h1 class="title monospace">
         Web technology specialist.
       </h1>
 
       <h2 class="paragraph">
         Building, consulting, research, and advisory for select partners and clients.
-      </h1>
+      </h2>
 
       <ul>
         <li>Open source/ NPM packages</li>
-        <li>Node.js scaling </li>
-        <li>AI x crypto: <a href="https://x402.org" target="_blank">x402</a></li>
+        <li>Node.js scaling & web app architecture</li>
+        <li>AI x Crypto: <a href="https://x402.org" target="_blank">x402</a></li>
         <li>Web scraping & search</li>
-        <li>Large-scale web app architecture</li>
         <li>UI engineering</li>
-        <li>Rescue or diagnostic work</li>
+        <li>Rescue and diagnostic work</li>
         <li>Technical due-diligence</li>
       </ul>
 
     </div>
 
-    <div class="container">
+    <div class="container" style="position: relative;">
 
-      <h2 class="subtitle">Principal: Lauren Garcia</h2>
+      <h2 class="subtitle monospace"><span class="dnone--mobile">Principal:</span> Lauren Garcia</h2>
 
-      <p class="paragraph" style="margin-bottom: 0px;">
-
+      <div style="position: absolute; top: 25px; right: 30px;">
         <a href="https://github.com/laurengarcia"
           aria-label="laurengarcia profile on GitHub"
-          style="display: inline-block; height: 45px; margin: 10px 10px 0 0px; text-decoration: none;"
+          style="margin-right: 5px; display: inline-block; height: 35px; text-decoration: none;"
           target="_blank">
           <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25px" viewBox="0 0 49 48" version="1.1">
           <g id="surface1">
@@ -138,27 +174,26 @@
         </a>
         <a href="https://www.npmjs.com/~laurengarcia"
           aria-label="laurengarcia profile on npmjs.com"
-          style="display: inline-block; text-decoration: none;"
+          style="text-decoration: none;"
           target="_blank">
           <svg viewBox="0 0 780 250" width="50px">
             <path fill="#8A2BE2" stroke-width="0" stroke="" d="M240,250h100v-50h100V0H240V250z M340,50h50v100h-50V50z M480,0v200h100V50h50v150h50V50h50v150h50V0H480z M0,200h100V50h50v150h50V0H0V200z"></path>
           </svg>
         </a>
-      </p>
+      </div>
 
       <ul>
-        <li>AI-assisted software engineer with a knack for getting into the weeds</li>
-        <li>Experienced with startups and big tech ecosystem</li>
-        <li>Enjoy doing research and technical diligence</li>
+        <li>Open source author and maintainer, my software is used at scale</li>
+        <li>Experienced and AI-upskilled</li>
         <li>I move fast and fix things</li>
       </ul>
 
       <p class="paragraph" style="margin-top: 30px;">
-        I authored &amp; maintain <a href="https://www.npmjs.com/package/url-metadata">url-metadata</a>,
+        Authored &amp; maintain <a href="https://www.npmjs.com/package/url-metadata">url-metadata</a>,
         an open source isomorphic NPM module for scraping and extracting from web pages in Node.js or the
         browser (4.8 million downloads over 10 years).
         <br /><br />
-        Currently running <a href="https://minifetch.com" class="link" target="_blank">Minifetch</a> as a side project, it is
+        Currently running <a href="https://minifetch.com" class="link" target="_blank">Minifetch</a> as a side project,
         a hosted web scraping toolkit for AI agents and humans built on top of it.
       </p>
 
@@ -172,8 +207,8 @@
         </svg>
       </a>
 
-      <p class="paragraph" style="margin-top: 30px;">
-        <span class="bold">Want help? Contact me:</span>
+      <p class="paragraph" style="margin-top: 30px; margin-bottom: 0;">
+        <span class="bold">Need help? Contact me:</span>
         <br />
         <span class="dnone">tel</span>eljee <span class="dnone">\.</span>[at]<span class="dnone">\.</span> proton<span class="dnone">boink!</span>mail.com
       </p>
